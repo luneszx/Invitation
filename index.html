@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>प्रशांत और उजाला - विवाह निमंत्रण</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="intro-screen">
+    <div class="sparkle"></div>
+    <h1 class="intro-text">💝 एक तोहफ़ा आपके लिए...</h1>
+  </div>
+
+  <div class="invitation" id="invitation">
+    <header>
+      <h1>प्रशांत ❤️ उजाला</h1>
+      <h2>बंधन में बंधने जा रहे हैं</h2>
+      <!-- Tilak Section -->
+    <div class="date">तिलक समारोह: सोमवार, 17 नवम्बर 2025</div>
+
+    <!-- Wedding Section -->
+    <div class="date">विवाह: शुक्रवार, 21 नवम्बर 2025</div>
+
+      <div class="venue">📍 बथनाराम, मुजफ्फरपुर</div>
+    </header>
+
+    <section class="message">
+      <p>
+        दो दिल, एक आत्मा — प्रेम के बंधन में सदा के लिए एक हो रहे हैं।  
+        हमारे विवाह के इस शुभ अवसर पर, आपके स्नेह और आशीर्वाद की अपेक्षा है।
+      </p>
+      <p>
+        आपकी उपस्थिति हमारे जीवन का सबसे सुंदर तोहफ़ा होगी।  
+        आइए, इस खुशियों के दिन को यादगार बनाएं!
+      </p>
+    </section>
+
+    <section class="rsvp">
+      <p><strong>संपर्क करें:</strong> 📞 6207991263</p>
+    </section>
+
+    <footer>
+      सप्रेम,  
+      <br>प्रशांत ❤️ उजाला
+    </footer>
+  </div>
+
+  <script>
+    // Smooth gift-opening transition
+    window.onload = () => {
+      const intro = document.querySelector('.intro-screen');
+      setTimeout(() => {
+        intro.classList.add('hide');
+        document.getElementById('invitation').classList.add('show');
+      }, 3000);
+    };
+  </script>
+</body>
+</html>
